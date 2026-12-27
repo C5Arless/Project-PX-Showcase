@@ -6,12 +6,12 @@
 
 <!-- BADGE / TAG IN CIMA ALLA PAGINA -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Unity-Engine-%23000000.svg?style=flat&Color=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/C%23-Programming-239120?style=flat&labelColor=111111" alt="C#" />
-  <img src="https://img.shields.io/badge/Blender-3D%20Art-E87D0D?style=flat&logo=blender&logoColor=white&labelColor=111111" alt="Blender" />
-  <img src="https://img.shields.io/badge/Audacity-Audio Processing-0000CC?style=flat&logo=audacity&logoColor=white&labelColor=111111" alt="Audacity" />
-  <img src="https://img.shields.io/badge/LMMS-Music-12B886?style=flat&labelColor=111111" alt="LMMS" />
-  <img src="https://img.shields.io/badge/Build-Playable-2EA44F?style=flat&labelColor=111111" alt="Build" />
+  <img src="https://badgen.net/badge/Unity/Engine/111111" alt="Unity" />
+  <img src="https://badgen.net/badge/C%23/Programming/239120" alt="C#" />
+  <img src="https://badgen.net/badge/Blender/3D%20Art/E87D0D" alt="Blender" />
+  <img src="https://badgen.net/badge/Audacity/Audio Processing/0000CC" alt="Audacity" />
+  <img src="https://badgen.net/badge/LMMS/Music/12B886" alt="LMMS" />
+  <img src="https://badgen.net/badge/Build/Playable/2EA44F" alt="Build" />
 </p>
 
 <p>
