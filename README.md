@@ -11,11 +11,11 @@
   <img src="https://badgen.net/badge/Blender/3D%20Art/E87D0D" alt="Blender" />
   <img src="https://badgen.net/badge/Audacity/Audio Processing/0000CC" alt="Audacity" />
   <img src="https://badgen.net/badge/LMMS/Music/12B886" alt="LMMS" />
-  <img src="https://badgen.net/badge/Build/Playable/2EA44F" alt="Build" />
+  <img src="https://badgen.net/badge/Build State/Playable/2EA44F" alt="Build" />
 </p>
 
 <p>
-  <a href="#-pitch--ruolo">Pitch</a> •
+  <a href="#-goals">Goals</a> •
   <a href="#-gameplay--meccaniche">Gameplay</a> •
   <a href="#-sistemi--logica-c--unity">Sistemi</a> •
   <a href="#-3d--arte-blender">3D</a> •
@@ -27,30 +27,28 @@
 
 ---
 
-## 🎯 Pitch & Ruolo
+## 🎯 Goals
 
-**In breve:** [Una frase su loop principale, ambientazione e durata della build.]
+What started as a university coursework project grew into my **thesis**, serving as a practical sandbox to combine academic theory with real-world game production. Beyond delivering a playable build, my main goals were:
 
-- **Ruolo nel progetto:** Solo developer (programmazione, 3D, SFX, OST, design e integrazione).
-- **Focus della build:** [Es. vertical slice giocabile di 5 minuti, sistema di combattimento, level design del primo livello.]
+- **Full-Pipeline Proficiency:** Gaining hands-on experience across programming (**C#/Unity**), 3D asset creation (**Blender**), and audio/music production (**Audacity/LMMS**).
+- **Architectural Rigor:** Treating a solo game like a production-grade software project—focusing on separation of concerns, design patterns, and maintainable C# systems.
+- **Design-Driven Development:** Exploring different game design solutions and translating abstract ideas into responsive, testable gameplay mechanics.
 
-<!-- MEDIA PITCH -->
-<div align="center">
-  <img src="./media/pitch-trailer.gif" alt="Clip di presentazione del gioco" width="85%">
-</div>
+<br>
 
 ---
 
-## 🕹️ Gameplay & Meccaniche
+## 🕹️ Features
 
-- **[Meccanica 1]:** [Cosa fa il giocatore e come risponde il gioco.]
-- **[Meccanica 2]:** [Controlli, feedback visivo o rischio/ricompensa.]
-- **[Meccanica 3]:** [Progressione, UI o condizioni di vittoria/sconfitta.]
+- **[Main Menu]:** Instead of a static 2D overlay, the main menu is built as an interactive **3D diegetic / world-space scene** integrated with **Blender** assets and camera transitions in **Unity**. It sets the tone immediately and keeps visual continuity between the front-end and active gameplay.
 
+<br>
 <!-- MEDIA GAMEPLAY -->
 <div align="center">
-  <img src="./media/gameplay-loop.gif" alt="Loop di gameplay e controlli" width="85%">
+  <img src="./media/MainMenu.gif" alt="Loop di gameplay e controlli" width="70%">
 </div>
+<br>
 
 ---
 
