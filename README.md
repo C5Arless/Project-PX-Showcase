@@ -16,11 +16,9 @@
 
 <p>
   <a href="#-goals">Goals</a> •
-  <a href="#-gameplay--meccaniche">Gameplay</a> •
-  <a href="#-sistemi--logica-c--unity">Sistemi</a> •
-  <a href="#-3d--arte-blender">3D</a> •
-  <a href="#-audio--colonna-sonora-lmms--audacity">Audio</a> •
-  <a href="#-come-avviare-la-build">Avvio</a>
+  <a href="#-features">Features</a> •
+  <a href="#-systems">Systems</a> •
+  <a href="#-installing">Installing</a>
 </p>
 
 </div>
@@ -52,7 +50,7 @@ What started as a university coursework project grew into my **thesis**, serving
 
 ---
 
-## 🧩 Sistemi & Logica (C# & Unity)
+## 🧩 Systems
 
 Questa repository ospita esclusivamente la **build eseguibile** del gioco; il codice sorgente non è pubblico. Di seguito una panoramica delle scelte tecniche implementate:
 
@@ -67,6 +65,6 @@ Questa repository ospita esclusivamente la **build eseguibile** del gioco; il co
 
 ---
 
-## 🧊 3D & Arte (Blender)
+## 🪄 Installing
 
 Tutti gli asset 3D sono stati modellati
