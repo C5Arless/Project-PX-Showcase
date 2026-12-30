@@ -44,11 +44,11 @@ What started as a university coursework project grew into my **thesis**, serving
 
 <br>
 <div align="center">
-  <img src="./media/MainMenu.gif" alt="Main Menu" width="70%">
+  <img src="./media/MainMenu_2.webp" alt="Main Menu" width="70%">
 </div>
 <br>
 <div align="center">
-  <img src="./media/PauseMenu.gif" alt="Pause Menu" width="70%">
+  <img src="./media/PauseMenu_2.webp" alt="Pause Menu" width="70%">
 </div>
 <br>
 
@@ -56,11 +56,11 @@ What started as a university coursework project grew into my **thesis**, serving
 
 <br>
 <div align="center">
-  <img src="./media/Level.gif" alt="Level Cinematic" width="70%">
+  <img src="./media/Level_2.webp" alt="Level Cinematic" width="70%">
 </div>
 <br>
 <div align="center">
-  <img src="./media/SceneTransition.gif" alt="Level Transition" width="70%">
+  <img src="./media/SceneTransition_2.webp" alt="Level Transition" width="70%">
 </div>
 <br>
 
@@ -68,7 +68,7 @@ What started as a university coursework project grew into my **thesis**, serving
 
 <br>
 <div align="center">
-  <img src="./media/Combat.gif" alt="Combat example" width="70%">
+  <img src="./media/Combat_2.webp" alt="Combat example" width="70%">
 </div>
 <br>
 
@@ -76,7 +76,7 @@ What started as a university coursework project grew into my **thesis**, serving
 
 <br>
 <div align="center">
-  <img src="./media/InteractionPowerUp.gif" alt="Interaction example" width="70%">
+  <img src="./media/InteractionPowerUp_2.webp" alt="Interaction example" width="70%">
 </div>
 <br>
 
@@ -84,7 +84,7 @@ What started as a university coursework project grew into my **thesis**, serving
 
 <br>
 <div align="center">
-  <img src="./media/ActionCamera.gif" alt="Action Camera example" width="70%">
+  <img src="./media/ActionCamera_2.webp" alt="Action Camera example" width="70%">
 </div>
 <br>
 
