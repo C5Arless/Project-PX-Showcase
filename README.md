@@ -1,5 +1,7 @@
 <div align="center">
 
+<br>
+
 <img src="./media/Logoaplha.png" alt="Banner principale del gioco" width="50%">
 
 **Platform 3D · Windows · Build v[0.07.b] — Game Dev portfolio project**
@@ -19,7 +21,7 @@
   <a href="#-goals">Goals</a> •
   <a href="#-features">Features</a> •
   <a href="#-systems">Systems</a> •
-  <a href="#-installing">Installing</a>
+  <a href="#-Future-developments">Future Developments</a>
 </p>
 
 </div>
@@ -92,19 +94,17 @@ What started as a university coursework project grew into my **thesis**, serving
 
 ## 🧩 Systems
 
-Questa repository ospita esclusivamente la **build eseguibile** del gioco; il codice sorgente non è pubblico. Di seguito una panoramica delle scelte tecniche implementate:
+This repository hosts the playable build only; the source code is kept private. Below is an overview of the core technical systems implemented:
 
-- **Sistemi principali:** [Es. State Machine per il player/nemici, Input System, gestione eventi/UI, sistema di salvataggio.]
-- **Ottimizzazione e design:** [Es. Object Pooling per proiettili/particelle, gestione del framerate, logica modulare.]
-- **Sfida tecnica risolta:** [Una breve descrizione di un problema di gameplay o performance che hai risolto.]
+- **Hierarchical Character Controller (FSM)** Player movement and actions are driven by a Hierarchical Finite State Machine structured around root states and sub-states (e.g., separating broad locomotion contexts from granular actions). Rather than overloading state classes, the controller delegates responsibilities to dedicated handlers for collision detection (powered by a custom sensor kit), input buffering/processing, animation control, and state switching.
 
-<!-- MEDIA SISTEMI / DEBUG O DIAGRAMMA -->
-<div align="center">
-  <img src="./media/unity-systems.png" alt="Schema dei sistemi o schermata in-game con debug/UI" width="85%">
-</div>
+- **Event & Cinematic Orchestrator:** A centralized orchestration system coordinates interaction events, action sequences, and cinematics across the game world. It supports priority flags to resolve overlapping triggers cleanly and allows synchronous event execution, ensuring that camera shifts, animations, UI prompts, and gameplay locks stay tightly aligned.
+
+- **Hierarchical Manager Architecture:** Core game systems are organized under a hierarchical manager structure designed to maximize decoupling. By isolating responsibilities across clearly scoped managers, individual features (combat, audio, UI, interactions, and progression) communicate without tight dependencies, simplifying debugging and future feature expansion.
+
 
 ---
 
-## 🪄 Installing
+## 🪄 Future Developments
 
-Tutti gli asset 3D sono stati modellati
+The build includes an experimental version of a next-generation character controller aimed at improving movement precision and expanding traversal mechanics like diving, crouching, jump variations, and ledge grabbing and more!. 
