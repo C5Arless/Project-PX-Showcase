@@ -4,6 +4,8 @@
 
 <img src="./media/Logoaplha.png" alt="Banner principale del gioco" width="50%">
 
+<br>
+
 **Platform 3D · Windows · Build v[0.07.b] — Game Dev portfolio project**
 
 <!-- BADGE / TAG IN CIMA ALLA PAGINA -->
